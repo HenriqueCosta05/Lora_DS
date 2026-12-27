@@ -1,13 +1,24 @@
-# Lora Design System
+<h1 align="center">Lora Design System</h1>
+<h3 align="center">Accessible React component library built on React Aria Components</h3>
 
-A comprehensive, accessible design system built with React Aria Components, featuring 48+ production-ready components.
+<p align="center">
+  <img src="https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB" alt="React" />
+  <img src="https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white" alt="TypeScript" />
+  <img src="https://img.shields.io/badge/React_Aria-E1251B?style=for-the-badge" alt="React Aria" />
+  <img src="https://img.shields.io/badge/Next.js-000000?style=for-the-badge&logo=nextdotjs&logoColor=white" alt="Next.js" />
+  <img src="https://img.shields.io/badge/Storybook-FF4785?style=for-the-badge&logo=storybook&logoColor=white" alt="Storybook" />
+  <img src="https://img.shields.io/badge/Vitest-6E9F18?style=for-the-badge&logo=vitest&logoColor=white" alt="Vitest" />
+  <img src="https://img.shields.io/badge/License-MIT-1E40AF?style=for-the-badge" alt="License MIT" />
+</p>
+
+A comprehensive, accessible design system built with React Aria Components, featuring 46 components.
 
 <img width="1912" height="871" alt="image" src="https://github.com/user-attachments/assets/4ff1f6af-e94b-430e-acc2-7416674ee5f8" />
 
 
 ## Features
 
-- 🎨 **48+ Components** - Complete set of UI components for modern web applications
+- 🎨 **46 Components** - Complete set of UI components for modern web applications
 - ♿ **Accessible** - Built with React Aria for WCAG compliance
 - 🎭 **Dark/Light Mode** - Automatic theme switching based on user preference
 - 📦 **Tree-shakeable** - Import only what you need
@@ -41,7 +52,7 @@ import { ButtonComponent } from 'lora-ds';
 
 export default function App() {
   return (
-    <ButtonComponent variant="contained" color="primary">
+    <ButtonComponent variant="primary">
       Click me
     </ButtonComponent>
   );
@@ -53,7 +64,7 @@ export default function App() {
 - **Button** - Primary action button with variants
 - **ButtonGroup** - Group related buttons together
 
-### Forms (16)
+### Forms (13)
 - **Autocomplete** - Text input with suggestions
 - **Checkbox** - Checkbox with indeterminate state
 - **DatePicker** - Single date selection
@@ -73,7 +84,7 @@ export default function App() {
 - **Popover** - Floating content container
 - **Tooltip** - Contextual help tooltips
 
-### Navigation (8)
+### Navigation (9)
 - **Breadcrumbs** - Navigation trail
 - **Drawer** - Sliding side panel
 - **Link** - Hyperlinks with variants
@@ -84,7 +95,7 @@ export default function App() {
 - **Tabs** - Tabbed navigation
 - **TreeView** - Hierarchical tree navigation
 
-### Data Display (13)
+### Data Display (10)
 - **Accordion** - Expandable content panels
 - **Avatar** - User profile images
 - **Badge** - Status indicators
@@ -115,8 +126,8 @@ The design system includes a comprehensive color system with automatic dark/ligh
 
 ```css
 /* Colors available */
---primary: #F75A00
---secondary: #859448
+--primary: #3A5CCC
+--secondary: #2F8F83
 --success, --error, --warning, --info
 /* Plus dark mode variants */
 ```
@@ -139,6 +150,14 @@ const MyButton: React.FC<BaseButtonProps> = (props) => {
 - Firefox (latest)
 - Safari (latest)
 - Edge (latest)
+
+## Development
+
+```bash
+npm install
+npm run storybook   # component docs on http://localhost:6006
+npm run build:lib   # build the package
+```
 
 ## Contributing
 
